@@ -18,7 +18,7 @@ jobs:
         with:
           gradle-version: '8.2'
 
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
 
       - name: Extract project
         run: unzip Aquilion16_Android_Project.zip
